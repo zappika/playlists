@@ -4,7 +4,7 @@
     "month": "OCT",
     "year": "2026",
     "title": "2610",
-    "appleUrl": "",
+    "appleUrl": "https://music.apple.com/se/playlist/2610/pl.u-d2b0vq0CBdzzzg?l=en",
     "spotifyUrl": "",
     "cover": "",
     "tracks": [
@@ -103,6 +103,12 @@
         "title": "American Dream (Herbert's Edibles Dub)",
         "artist": "eee gee & Matthew Herbert",
         "time": "4:48"
+      },
+      {
+        "n": 17,
+        "title": "Bloodstream",
+        "artist": "Stateless",
+        "time": "5:11"
       }
     ]
   },
@@ -111,7 +117,7 @@
     "month": "SEP",
     "year": "2026",
     "title": "2609",
-    "appleUrl": "",
+    "appleUrl": "https://music.apple.com/se/playlist/2609/pl.u-38oWr8yIgqDDDN?l=en",
     "spotifyUrl": "",
     "cover": "",
     "tracks": [
@@ -123,33 +129,51 @@
       },
       {
         "n": 2,
-        "title": "Wu-Gambinos",
-        "artist": "Raekwon",
-        "time": "5:40"
-      },
-      {
-        "n": 3,
         "title": "Marianne",
         "artist": "Fontaines D.C.",
         "time": "3:45"
       },
       {
-        "n": 4,
-        "title": "Wu-Gambinos",
-        "artist": "Raekwon",
-        "time": "5:40"
-      },
-      {
-        "n": 5,
+        "n": 3,
         "title": "Crispy Skin",
         "artist": "Squid",
         "time": "6:19"
       },
       {
-        "n": 6,
+        "n": 4,
         "title": "Shankara",
         "artist": "Hilight Tribe & Whicked Hayo",
         "time": "6:40"
+      },
+      {
+        "n": 5,
+        "title": "Mamma Pappa Barn",
+        "artist": "Ebba Grön",
+        "time": "2:57"
+      },
+      {
+        "n": 6,
+        "title": "Ti Amo (Metro Extended Mix)",
+        "artist": "Gina G.",
+        "time": "4:24"
+      },
+      {
+        "n": 7,
+        "title": "Did My Best",
+        "artist": "The Voidz",
+        "time": "4:56"
+      },
+      {
+        "n": 8,
+        "title": "Nosedive",
+        "artist": "Man/Woman/Chainsaw",
+        "time": "5:39"
+      },
+      {
+        "n": 9,
+        "title": "Wink Wink",
+        "artist": "Charli xcx",
+        "time": "2:02"
       }
     ]
   },
