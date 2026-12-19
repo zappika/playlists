@@ -1,5 +1,148 @@
 [
   {
+    "id": "2026-11",
+    "month": "NOV",
+    "year": "2026",
+    "title": "2611",
+    "appleUrl": "https://music.apple.com/se/playlist/2611/pl.u-e98loWDcWevvv1?l=en",
+    "spotifyUrl": "",
+    "cover": "",
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Kærestersangen",
+        "artist": "Blaue Blume",
+        "time": "3:37"
+      },
+      {
+        "n": 2,
+        "title": "Random Violence",
+        "artist": "Hot Chip",
+        "time": "5:15"
+      },
+      {
+        "n": 3,
+        "title": "The Cold Part",
+        "artist": "Modest Mouse",
+        "time": "5:00"
+      },
+      {
+        "n": 4,
+        "title": "This Mirror Weighs a Ton",
+        "artist": "Interpol",
+        "time": "5:12"
+      },
+      {
+        "n": 5,
+        "title": "The Death of You and Me",
+        "artist": "Noel Gallagher's High Flying Birds",
+        "time": "3:29"
+      },
+      {
+        "n": 6,
+        "title": "Solo tu",
+        "artist": "Matia Bazar",
+        "time": "3:28"
+      },
+      {
+        "n": 7,
+        "title": "Credit To Treason",
+        "artist": "DEADLETTER",
+        "time": "5:03"
+      },
+      {
+        "n": 8,
+        "title": "Dayglo Reflection (feat. Lana Del Ray)",
+        "artist": "Bobby Womack",
+        "time": "4:18"
+      },
+      {
+        "n": 9,
+        "title": "Woke Up This Morning (Detroit Mix)",
+        "artist": "Alabama 3",
+        "time": "4:14"
+      },
+      {
+        "n": 10,
+        "title": "Love Triangle",
+        "artist": "Angèle, Caroline Polachek & SebastiAn",
+        "time": "3:44"
+      },
+      {
+        "n": 11,
+        "title": "It Was a Very Good Year",
+        "artist": "Frank Sinatra",
+        "time": "4:26"
+      },
+      {
+        "n": 12,
+        "title": "Retro",
+        "artist": "Dream Fruits Sounds",
+        "time": "4:19"
+      },
+      {
+        "n": 13,
+        "title": "My Zero",
+        "artist": "Ezra Furman",
+        "time": "3:55"
+      },
+      {
+        "n": 14,
+        "title": "Nearly Daffodils",
+        "artist": "English Teacher",
+        "time": "3:46"
+      },
+      {
+        "n": 15,
+        "title": "Dark Days (feat. Sylvan Esso)",
+        "artist": "Local Natives",
+        "time": "3:01"
+      },
+      {
+        "n": 16,
+        "title": "When the Sun Hits",
+        "artist": "Slowdive",
+        "time": "4:47"
+      },
+      {
+        "n": 17,
+        "title": "Wrong",
+        "artist": "Everything But the Girl",
+        "time": "4:36"
+      },
+      {
+        "n": 18,
+        "title": "Comforting Sounds",
+        "artist": "Mew",
+        "time": "8:53"
+      },
+      {
+        "n": 19,
+        "title": "Dine N'Dash",
+        "artist": "The Strokes",
+        "time": "5:03"
+      },
+      {
+        "n": 20,
+        "title": "Raspberry Jam",
+        "artist": "Allah-Las",
+        "time": "3:48"
+      },
+      {
+        "n": 21,
+        "title": "Disco",
+        "artist": "Surf Curse",
+        "time": "2:32"
+      },
+      {
+        "n": 22,
+        "title": "Wink Wink",
+        "artist": "Charli xcx",
+        "time": "2:02"
+      }
+    ]
+  },
+  {
     "id": "2026-10",
     "month": "OCT",
     "year": "2026",
